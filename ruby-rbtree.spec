@@ -1,12 +1,12 @@
 %define pkgname rbtree
 Summary:	A sorted associative collection for Ruby
 Name:		ruby-%{pkgname}
-Version:	0.4.6
+Version:	0.4.7
 Release:	1
 License:	Multi-license
 Group:		Development/Languages
 Source0:	http://rubygems.org/downloads/%{pkgname}-%{version}.gem
-# Source0-md5:	0990fd3e720d3beeaaa871fcde8e75da
+# Source0-md5:	ebf6bdcdb0ad45d61236ddf0ec4a7003
 URL:		http://www.geocities.co.jp/SiliconValley-PaloAlto/3358/ruby/rbtree/index.html
 BuildRequires:	rpm-rubyprov
 BuildRequires:	rpmbuild(macros) >= 1.665
